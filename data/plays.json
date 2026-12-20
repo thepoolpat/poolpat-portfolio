@@ -1,6 +1,6 @@
 {
   "artist": "Poolpat",
-  "last_updated": "2026-12-13T21:09:11.850317+00:00",
+  "last_updated": "2026-12-20T11:51:17.394434+00:00",
   "soundcloud": {
     "url": "https://soundcloud.com/poolpat",
     "tracks": {
@@ -400,7 +400,7 @@
     "total_tracks": 47,
     "followers": 130,
     "fetch_status": "success",
-    "last_successful_fetch": "2026-12-13T21:09:13.075055+00:00",
+    "last_successful_fetch": "2026-12-20T11:51:18.428177+00:00",
     "total_streams_sc": 18635,
     "total_downloads": 3690,
     "source": "SoundCloud Insights (All Platforms, All Time, 2016-Present)"
